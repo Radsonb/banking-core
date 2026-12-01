@@ -9,7 +9,7 @@ CREATE TABLE customers (
         UNIQUE (identity_subject),
 
     CONSTRAINT ck_customers_full_name
-        CHECK (char_length(trim(full_name)) BERWEEN 3 and 150),
+        CHECK (char_length(trim(full_name)) BETWEEN 3 AND 150),
 
     CONSTRAINT ck_customers_status
         CHECK (status IN (

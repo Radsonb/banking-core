@@ -30,7 +30,7 @@ public class CustomerRules {
     return new Customer(
       id, 
       identitySubject, 
-      fullName, 
+      normalizedName, 
       CustomerStatus.PENDING_VERIFICATION, 
       createdAt
     );
